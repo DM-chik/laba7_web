@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <rect width="400" height="600" fill="#e6e9f0"/>
+  <rect x="60" y="190" width="280" height="180" rx="18" fill="#cfd6e3"/>
+  <circle cx="125" cy="255" r="16" fill="#9aa6bb"/>
+  <circle cx="150" cy="255" r="16" fill="#9aa6bb"/>
+  <circle cx="175" cy="255" r="16" fill="#9aa6bb"/>
+  <circle cx="200" cy="255" r="16" fill="#9aa6bb"/>
+  <circle cx="225" cy="255" r="16" fill="#9aa6bb"/>
+  <circle cx="250" cy="255" r="16" fill="#9aa6bb"/>
+  <circle cx="275" cy="255" r="16" fill="#9aa6bb"/>
+  <polygon points="155,330 245,330 200,280" fill="#9aa6bb"/>
+  <text x="200" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#7c899e">Нет постера</text>
+</svg>
